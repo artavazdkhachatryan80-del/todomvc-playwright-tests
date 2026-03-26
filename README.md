@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # todomvc-playwright
 
 E2E tests for [TodoMVC](https://demo.playwright.dev/todomvc/#/) — Python + Playwright.
@@ -40,3 +41,6 @@ pytest -v                     # verbose
 - Delete item → gone from All / Active / Completed views
 - Active filter → shows only incomplete items
 - Completed filter → shows only completed items
+=======
+# todomvc-playwright-tests
+>>>>>>> f2b48303fb3559787feff41681b68e34d97a7d62
